@@ -4,3 +4,14 @@ jklnwekf
 jklnwekfjk
 klkvop
 jkbdjku
+
+
+2 git remote -v                   
+   3 @github.com/Rushikesh-GH/gith...
+   4 git remote -v                   
+   5 git remote set-url origin htt...
+   6 git remote -v                   
+   7 git pust master origin          
+   8 git push master origin          
+   9 git push origin master          
+  10 ls                              
