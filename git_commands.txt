@@ -15,3 +15,14 @@ jkbdjku
    8 git push master origin          
    9 git push origin master          
   10 ls                              
+
+ git push origin master          
+  13 git push origin master          
+  14 git remote set-url origin htt...
+  15 git remote set-url origin htt...
+  16 git remote -v                   
+  17 git add git_commands.txt        
+  18 git commit -m "added new comm...
+  19 git push origin master          
+  20 git remote set-url origin htt...
+  21 git remote -v  
